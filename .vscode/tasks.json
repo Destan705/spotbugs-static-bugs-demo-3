@@ -1,0 +1,37 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Java: compile",
+            "type": "shell",
+            "command": "./mvnw",
+            "args": [
+                "compile"
+            ],
+            "group": "build",
+            "problemMatcher": []
+        },
+        {
+            "label": "SpotBugs: generate report",
+            "type": "shell",
+            "command": "./mvnw",
+            "args": [
+                "-Dspotbugs.failOnError=false",
+                "compile",
+                "spotbugs:spotbugs"
+            ],
+            "group": "test",
+            "problemMatcher": []
+        },
+        {
+            "label": "SpotBugs: check and fail build",
+            "type": "shell",
+            "command": "./mvnw",
+            "args": [
+                "verify"
+            ],
+            "group": "test",
+            "problemMatcher": []
+        }
+    ]
+}

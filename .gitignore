@@ -1,0 +1,4 @@
+target/
+demo.log
+.mvn/apache-maven-*/
+.mvn/apache-maven-*-bin.tar.gz
